@@ -1,0 +1,6 @@
+service:
+  front-app:
+    image: medbouhdida/front-app
+    container_name: front-app
+    ports:
+      - "5002:80"
